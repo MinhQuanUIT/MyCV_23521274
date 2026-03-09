@@ -1,0 +1,14 @@
+# Handle line endings automatically for all files
+* text=auto
+
+# Force Unix LF for shell scripts (used by Gradle wrapper on Linux/Mac)
+gradlew text eol=lf
+
+# Treat binary files as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.keystore binary
+*.jks binary
